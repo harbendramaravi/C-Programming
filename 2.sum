@@ -1,0 +1,11 @@
+// sum of two numbers
+#include<stdio.h>
+int main()
+{
+  int a,b,sum;
+  printf("enter two number :");
+  scanf("%d%d",&a,&b);
+  sum = a+b;
+  printf("sumation of %d and %d = %d",a,b,a+b);
+  return 0;
+}
