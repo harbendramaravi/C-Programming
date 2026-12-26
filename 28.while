@@ -1,0 +1,16 @@
+// print all even numbers up to n using while 
+#include<stdio.h>
+int main()
+{
+  int i,n;
+  printf("enter the value of n");
+  scanf("%d",&n);
+  i=2;
+  printf("these are all even numbers up to %d\n",n);
+  while(i<=n)
+  {
+    printf("%d\n",i);
+    i+=2;
+  }
+  return 0;
+}
