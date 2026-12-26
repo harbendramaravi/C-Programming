@@ -1,0 +1,15 @@
+// print your name n times using while 
+#include<stdio.h>
+int main()
+{
+  int i,n;
+  printf("How many times print your name:");
+  scanf("%d",&n);
+  i=0;
+  while(i<n)
+  {
+    printf("Harbendra maravi\n");
+    i++;
+  }
+  return 0;
+}
