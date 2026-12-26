@@ -1,0 +1,15 @@
+// print integer numbers 1- n times using while 
+#include<stdio.h>
+int main()
+{
+  int i,n;
+  printf("How many integer numbers print");
+  scanf("%d",&n);
+  i=1;
+  while(i<=n)
+  {
+    printf("%d\n",i);
+    i++;
+  }
+  return 0;
+}
