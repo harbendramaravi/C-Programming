@@ -1,0 +1,17 @@
+
+//find factorial of number
+#include<stdio.h>
+int main()
+{
+  int n,i,fact=1;
+  printf("factorial of  : ");
+  scanf("%d",&n);
+  i=1;
+  while(i<=n)
+  {
+    fact = fact*i;
+    i++;
+  }
+  printf("%d",fact);
+  return 0;
+}
