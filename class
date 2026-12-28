@@ -1,0 +1,24 @@
+//sum of two numbers using class
+#include<stdio.h>
+class addition
+{
+    public:
+    int a,b,sum;
+    void input()
+    {
+        printf("enter two numbers :");
+        scanf("%d%d",&a,&b);
+    }
+    void output()
+    {
+        sum = a+b;
+        printf("sum of two numbers = %d",sum);
+    }
+};
+int main()
+{
+    addition add;
+    add.input();
+    add.output();
+    return 0;
+}
