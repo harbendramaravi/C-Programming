@@ -1,0 +1,26 @@
+//find area of rectangle 
+#include<stdio.h>
+class rectangle 
+{
+    public:
+    int length,breadth,area;
+    void input()
+    {
+        printf("enter the value of length :");
+        scanf("%d",&length);
+        printf("enter the value of breadth :");
+        scanf("%d",&breadth);
+    }
+    void output()
+    {
+        area = length*breadth;
+        printf("area of rectangle = %d",area);
+    }
+};
+int main()
+{
+    rectangle add;
+    add.input();
+    add.output();
+    return 0;
+}
