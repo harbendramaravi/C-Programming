@@ -1,0 +1,28 @@
+//wap to calculate simple interest using class
+#include<stdio.h>
+class interest
+{
+    public:
+    float p,r,t,SI;
+    void input()
+    {
+        printf("enter the value of p :");
+        scanf("%f",&p);
+        printf("enter the value of r :");
+        scanf("%f",&r);
+        printf("enter the value of t :");
+        scanf("%f",&t);
+    }
+    void output()
+    {
+        SI = (p*r*t)/100;
+        printf("simple interest = %.2f",SI);
+    }
+};
+int main()
+{
+    interest add;
+    add.input();
+    add.output();
+    return 0;
+}
