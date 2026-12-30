@@ -1,0 +1,21 @@
+// Program to explain the working of do-while statement
+#include <stdio.h>
+
+int main()
+{
+    int i = 1, n;
+
+    printf("Enter the value of n: ");
+    scanf("%d", &n);
+
+    do
+    {
+        printf("Inside loop, i = %d\n", i);
+        i++;
+        printf("Checking condition: %d <= %d\n", i, n);
+    }
+    while (i <= n);
+
+    printf("Condition is false, loop ends.\n");
+    return 0;
+}
