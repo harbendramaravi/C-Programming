@@ -1,0 +1,133 @@
+#include<stdio.h>
+class vehicle
+{
+    public:
+    char brand[50],model[50],rg[50],colour[50];
+    void getinfo()
+    {
+        printf("enter name of brand :");
+        scanf("%49s",brand);
+        printf("enter model:");
+        scanf("%49s",model);
+        printf("enter registration number :");
+        scanf("%49s",rg);
+        printf("enter colour:");
+        scanf("%49s",colour);
+    }
+    void vehicledisplay()
+    {
+        printf("......vehical information......\n");
+        printf(" BRAND :%s\n",brand);
+        printf("MODEL :%s\n",model);
+        printf("REGISTRATION NUMBER :%s\n",rg);
+        printf("COLOUR :%s\n",colour);
+    }
+
+};
+class car : public vehicle
+{
+    public:
+    int capacity;
+    char type[20];
+    void getinfo1()
+    {
+        printf("enter sitting capacity :");
+        scanf("%d",&capacity);
+        printf("enter fuel type :");
+        scanf(" %19s",type);
+    }
+    void cardisplay()
+    {
+        printf("\n.....ALL ABOUT CAR.....\n");
+        printf("SITTING CAPACITY :%d\n",capacity);
+        printf("FUEL TYPE:%s\n",type);
+    }
+};
+class electriccar :public car  
+{
+    public:
+    float betterycapacity,time;
+    int range;
+    void getinfo2()
+    {
+        printf("enter battery capacity :");
+        scanf("%f",&betterycapacity);
+        printf("enter time :");
+        scanf("%f",&time);
+        printf("enter range :");
+        scanf("%d",&range);
+        
+    }
+    void electriccardisplay()
+    {
+        printf("\n......ALL ABOUT ELECTRIC CAR.....\n");
+        printf("BATTERY CAPACITY :%f\n",betterycapacity);
+        printf("TIME :%f\n",time);
+        printf("RANGE :%d\n",range);
+    }
+
+};
+class nonelectriccar : public car 
+{
+    public:
+    float tank,mileage;
+    void getinfo3()
+    {
+    printf("enter fuel tank capacity :");
+    scanf("%f",&tank);
+    printf("enter mileage :");
+    scanf("%f",&mileage);
+    }
+    void nondisplay()
+    {
+        printf("\n......ALL ABOUT NON ELECTRIC CAR.........\n");
+        printf("FUEL TANK CAPACITY :%f\n",tank);
+        printf("MILEAGE :%f\n",mileage);  
+    }
+
+};
+int main()
+{
+    electriccar c1;
+    nonelectriccar c2;
+
+    // ELECTRIC CAR
+    printf("\nENTER ELECTRIC CAR DETAILS\n");
+
+    c1.getinfo();           // Vehicle class
+    c1.getinfo1();          // Car class
+    c1.getinfo2();          // Electriccar class
+
+    c1.vehicledisplay();    // Vehicle class
+    c1.cardisplay();        // Car class
+    c1.electriccardisplay();// Electriccar class
+
+
+    // NON ELECTRIC CAR
+    printf("\nENTER NON ELECTRIC CAR DETAILS\n");
+
+    c2.getinfo();           // Vehicle class
+    c2.getinfo1();          // Car class
+    c2.getinfo3();          // Nonelectriccar class
+
+    c2.vehicledisplay();    // Vehicle class
+    c2.cardisplay();        // Car class
+    c2.nondisplay();        // Nonelectriccar class
+
+    return 0;
+}
+/*int main()
+{
+   electriccar c1;
+   nonelectriccar c2;
+   //c1.getinfo();
+   c1.getinfo1();
+   //c1.getinfo2();
+   c1.getinfo3();
+  // c1.vehicledisplay();
+   c1.cardisplay();
+  // c1.electriccardisplay();
+   c1.nondisplay();
+    return 0;
+}
+    */
