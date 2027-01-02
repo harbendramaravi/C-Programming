@@ -1,0 +1,23 @@
+//lcm of two number 
+#include <stdio.h>
+
+int main() {
+    int a, b, x, y, r, lcm;
+
+    printf("Enter two positive numbers: ");
+    scanf("%d %d", &a, &b);
+
+    x = a;
+    y = b;
+
+    while (y != 0) {
+        r = x % y;
+        x = y;
+        y = r;
+    }
+
+    lcm = (a / x) * b;   // x is now the HCF
+
+    printf("LCM = %d", lcm);
+    return 0;
+}
