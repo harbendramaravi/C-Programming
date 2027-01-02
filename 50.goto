@@ -1,0 +1,19 @@
+//print your name n times using goto
+#include <stdio.h>
+int main()
+{
+    int n, i = 1;
+
+    printf("Enter number of times: ");
+    scanf("%d", &n);
+
+    start:
+    if (i <= n)
+    {
+        printf("Harbendra\n");
+        i++;
+        goto start;
+    }
+
+    return 0;
+}
